@@ -1,0 +1,32 @@
+body { font-family: Arial; margin: 0; }
+header { background: #2699E6; padding: 15px; }
+nav ul { display: flex; gap: 20px; list-style: none; justify-content: center; }
+nav a { color: white; text-decoration: none; }
+section { padding: 30px; }
+input, textarea { width: 100%; margin: 10px 0; padding: 10px; }
+button { background: #2699E6; color: white; border: none; padding: 10px; }
+
+
+.projeto {
+  background: #f5f9ff;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+.projeto a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #2699E6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.projeto a:hover {
+  text-decoration: underline;
+}
+
+section {
+  max-width: 800px;
+  margin: auto;
+}
